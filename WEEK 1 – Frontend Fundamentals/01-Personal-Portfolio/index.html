@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Patil | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Aryan<span>.</span></a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home / About Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Aryan Patil</h1>
+          <h2 class="hero-subtitle">Full Stack Developer | MERN Stack | AI Enthusiast</h2>
+          <p class="hero-description">
+            I'm an Information Technology Engineering student passionate about
+            building practical web applications and solving real-world problems.
+            I work with JavaScript, React, Node.js, Express.js, MongoDB, and Python.
+            Currently, I'm strengthening my full-stack development skills,
+            exploring AI integration, and building projects that combine
+            modern web technologies with practical solutions.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Profile Image Placeholder -->
+        <div class="hero-image-wrapper">
+          <img
+            src="https://placehold.co/320x320/e2e8f0/1e293b?text=Aryan+Patil"
+            alt="Aryan Patil profile photo"
+            class="profile-image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Subsection -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills</h2>
+          <p class="section-subtitle">
+            Technologies and tools I use to build web applications and explore AI-powered solutions.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>HTML5 &amp; CSS3</h3>
+            <p>Semantic HTML, responsive layouts, Flexbox, CSS Grid, and modern UI design.</p>
+          </div>
+          <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>ES6+, DOM manipulation, asynchronous programming, and API integration.</p>
+          </div>
+          <div class="skill-card">
+            <h3>React.js</h3>
+            <p>Reusable components, React Hooks, React Router, and dynamic interfaces.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Node.js &amp; Express.js</h3>
+            <p>Backend development, RESTful APIs, middleware, and JWT authentication.</p>
+          </div>
+          <div class="skill-card">
+            <h3>MongoDB</h3>
+            <p>NoSQL database management, Mongoose, CRUD operations, and geospatial queries.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Python &amp; AI</h3>
+            <p>Python fundamentals, FastAPI, AI integration, and exploring machine learning.</p>
+          </div>
+          <div class="skill-card">
+            <h3>C &amp; C++</h3>
+            <p>Programming fundamentals, object-oriented programming, and problem-solving.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control, repository management, collaboration, and project deployment workflows.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Tailwind CSS</h3>
+            <p>Utility-first styling, responsive components, and modern frontend development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            My academic journey and technical learning.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card">
+            <span class="timeline-year">2024 – 2028</span>
+            <h3>Bachelor of Engineering in Information Technology</h3>
+            <p class="timeline-institution">St. Francis Institute of Technology, Mumbai</p>
+            <p class="timeline-details">
+              Currently pursuing Information Technology Engineering with a focus
+              on programming, web development, databases, software engineering,
+              and problem-solving.
+            </p>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-year">2022 – 2024</span>
+            <h3>Higher Secondary Education</h3>
+            <p class="timeline-institution">Higher Secondary School</p>
+            <p class="timeline-details">
+              Completed higher secondary education and developed an interest
+              in technology and computer science.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            A selection of my development projects, demonstrating my skills
+            in full-stack development, APIs, databases, and AI integration.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <div class="project-body">
+              <h3>EV Bharat – Smart EV Charging Station Locator</h3>
+              <p>
+                A full-stack EV charging platform that helps users discover
+                nearby charging stations, plan routes, book charging slots,
+                and interact with an AI-powered assistant. The project
+                combines geospatial queries, interactive maps, and cloud deployment.
+                Winner of the Software Category at Colloquium 2K26.
+              </p>
+              <ul class="tech-list">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>Rasa NLU</li>
+                <li>Mapbox</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Aryan1309006/EV-Bharat" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a href="https://ev-bharat-mu.vercel.app" target="_blank" rel="noreferrer">
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <div class="project-body">
+              <h3>SmartStock – Inventory Management Platform</h3>
+              <p>
+                A full-stack inventory management application that helps users
+                manage products, track expiry dates, monitor stock levels,
+                analyze inventory, and receive notifications. It also includes
+                AI-powered recipe suggestions based on available ingredients.
+              </p>
+              <ul class="tech-list">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>Tailwind CSS</li>
+                <li>AI Integration</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Aryan1309006/SmartStock" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a href="https://smart-stock13.vercel.app/" target="_blank" rel="noreferrer">
+                Live Demo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <div class="project-body">
+              <h3>InsurePredict – Insurance Prediction Application</h3>
+              <p>
+                An insurance prediction web application that connects a
+                React frontend with a FastAPI backend to process user inputs
+                and generate prediction results. Focused on API integration,
+                frontend-backend communication, and application deployment.
+              </p>
+              <ul class="tech-list">
+                <li>React</li>
+                <li>FastAPI</li>
+                <li>Python</li>
+                <li>REST API</li>
+                <li>Axios</li>
+              </ul>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Aryan1309006/InsurePredict" target="_blank" rel="noreferrer">
+                GitHub
+              </a>
+              <a href="https://insure-predict.vercel.app/" target="_blank" rel="noreferrer">
+                Live Demo
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2 class="section-title">Contact Me</h2>
+          <p>
+            I'm interested in web development opportunities, internships,
+            collaborations, and building meaningful software projects.
+            Feel free to connect with me!
+          </p>
+
+          <ul class="social-links">
+            <li>
+              <a href="mailto:YOUR_EMAIL@example.com">Email: YOUR_EMAIL@example.com</a>
+            </li>
+            <li>
+              <a href="https://github.com/Aryan1309006" target="_blank" rel="noreferrer">
+                GitHub: github.com/Aryan1309006
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/aryan-patil-357083331" target="_blank" rel="noreferrer">
+                LinkedIn: linkedin.com/in/aryan-patil-357083331
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Form UI -->
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Write your message here..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Aryan Patil. Built with HTML5, CSS3 &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Minimal Vanilla JavaScript for Mobile Navigation & Form Demo Feedback -->
+  <script>
+    // Toggle mobile navigation menu open/closed
+    const navToggle = document.getElementById("navToggle");
+    const navMenu = document.getElementById("navMenu");
+    const navLinks = document.querySelectorAll(".nav-link");
+
+    navToggle.addEventListener("click", () => {
+      const isOpen = navMenu.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    // Close mobile menu when a navigation link is clicked
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Handle contact form submission without page reload (static demo)
+    const contactForm = document.getElementById("contactForm");
+    const formFeedback = document.getElementById("formFeedback");
+
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const visitorName = document.getElementById("name").value.trim();
+      formFeedback.textContent =
+        "Thank you, " +
+        (visitorName || "friend") +
+        "! Your message has been recorded in this UI demo.";
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>

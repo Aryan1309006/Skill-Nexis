@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Semantic HTML5",
+    "description": "Learn why tags like header, main, section, and article improve accessibility, SEO, and code readability for beginners.",
+    "category": "HTML & CSS",
+    "author": "Editorial Team",
+    "date": "2026-01-12",
+    "image": "https://placehold.co/600x360/2563eb/ffffff?text=Semantic+HTML5"
+  },
+  {
+    "id": 2,
+    "title": "Mastering Flexbox Layouts in 15 Minutes",
+    "description": "Understand flex containers, alignment axes, wrapping, and responsive navigation bars using clear CSS Flexbox examples.",
+    "category": "HTML & CSS",
+    "author": "Frontend Mentor",
+    "date": "2026-01-18",
+    "image": "https://placehold.co/600x360/1d4ed8/ffffff?text=CSS+Flexbox"
+  },
+  {
+    "id": 3,
+    "title": "CSS Grid vs. Flexbox: When to Use Which",
+    "description": "A simple comparison between one-dimensional Flexbox layouts and two-dimensional CSS Grid templates for modern web pages.",
+    "category": "HTML & CSS",
+    "author": "Design Desk",
+    "date": "2026-01-25",
+    "image": "https://placehold.co/600x360/0284c7/ffffff?text=CSS+Grid"
+  },
+  {
+    "id": 4,
+    "title": "Understanding JavaScript Array Methods",
+    "description": "Explore map, filter, and find with practical beginner examples so you can transform and search data cleanly.",
+    "category": "JavaScript",
+    "author": "Code Coach",
+    "date": "2026-02-02",
+    "image": "https://placehold.co/600x360/ca8a04/ffffff?text=JS+Arrays"
+  },
+  {
+    "id": 5,
+    "title": "How DOM Events Work in Vanilla JavaScript",
+    "description": "Learn how addEventListener, event objects, and form submission handlers bring static web pages to life.",
+    "category": "JavaScript",
+    "author": "Student Contributor",
+    "date": "2026-02-09",
+    "image": "https://placehold.co/600x360/d97706/ffffff?text=DOM+Events"
+  },
+  {
+    "id": 6,
+    "title": "Thinking in React Components and Props",
+    "description": "Break large user interfaces into small, reusable React components and pass data downward safely with props.",
+    "category": "React",
+    "author": "Frontend Mentor",
+    "date": "2026-02-15",
+    "image": "https://placehold.co/600x360/0f766e/ffffff?text=React+Props"
+  },
+  {
+    "id": 7,
+    "title": "Managing Component State with useState",
+    "description": "See how React's useState hook stores user input, toggles UI panels, and triggers automatic re-renders.",
+    "category": "React",
+    "author": "Editorial Team",
+    "date": "2026-02-22",
+    "image": "https://placehold.co/600x360/0d9488/ffffff?text=React+useState"
+  },
+  {
+    "id": 8,
+    "title": "Building Controlled Forms in React",
+    "description": "Connect input values to React state, handle submit events cleanly, and display helpful validation feedback.",
+    "category": "React",
+    "author": "Code Coach",
+    "date": "2026-03-01",
+    "image": "https://placehold.co/600x360/7c3aed/ffffff?text=React+Forms"
+  },
+  {
+    "id": 9,
+    "title": "Responsive Design Breakpoints Made Simple",
+    "description": "Choose practical CSS media query breakpoints for phones, tablets, and desktops without overcomplicating styles.",
+    "category": "Web Design",
+    "author": "Design Desk",
+    "date": "2026-03-08",
+    "image": "https://placehold.co/600x360/db2777/ffffff?text=Responsive+UI"
+  },
+  {
+    "id": 10,
+    "title": "Writing Clean README Files for Your Projects",
+    "description": "Document your project purpose, features, folder structure, and setup steps so peers and reviewers can run your code easily.",
+    "category": "Developer Tips",
+    "author": "Student Contributor",
+    "date": "2026-03-14",
+    "image": "https://placehold.co/600x360/334155/ffffff?text=Clean+README"
+  }
+]
