@@ -2,7 +2,7 @@
 
 ![Internship](https://img.shields.io/badge/Skill%20Nexis-4--Week%20Internship-blue)
 ![Track](https://img.shields.io/badge/Track-Full%20Stack%20Development%20(MERN)-green)
-![Status](https://img.shields.io/badge/Status-Week%201%20Completed-success)
+![Status](https://img.shields.io/badge/Status-Week%202%20Completed-success)
 
 A collection of projects completed during the **4-Week Full Stack Development (MERN) Internship** at [Skill Nexis](https://www.skillnexis.in/).
 
@@ -18,7 +18,9 @@ Skill Nexis/
 │   ├── 01-Personal-Portfolio/
 │   ├── 02-React-Components-Practice/
 │   └── 03-React-Blog-UI/
-├── WEEK 2 – (To be added)
+├── WEEK 2 – Backend Development/
+│   ├── Note App/
+│   └── User Authentication +TO-DO/
 ├── WEEK 3 – (To be added)
 └── WEEK 4 – (To be added)
 ```
@@ -30,9 +32,8 @@ Skill Nexis/
 | Week | Focus | Status |
 |---|---|---|
 | Week 1 | Frontend Fundamentals and React | Completed |
-| Week 2 | MERN Development | Upcoming |
-| Week 3 | MERN Development | Upcoming |
-| Week 4 | Final Project and Submission | Upcoming |
+| Week 2 | Backend Development with Node.js, Express, and MongoDB | Completed |
+
 
 ---
 
@@ -87,22 +88,88 @@ A responsive blog interface that uses local JSON data for posts, search, and cat
 
 ---
 
+## Week 2 – Backend Development
+
+### 1. Notes Management API
+
+A RESTful notes API built with Node.js, Express, MongoDB, and Mongoose. The API uses JWT authentication and ensures that users can only access notes they own.
+
+- User registration and login
+- Password hashing with bcrypt
+- JWT authentication middleware
+- User profile retrieval
+- Create, read, update, and delete notes
+- MongoDB data persistence
+- Ownership-based note access
+- Environment-based configuration
+
+**Technologies:** Node.js, Express 5, MongoDB, Mongoose, JWT, bcrypt, CORS, dotenv
+
+**Main API Routes:**
+
+- `POST /api/users/register`
+- `POST /api/users/login`
+- `GET /api/users/profile`
+- `POST /api/notes/addnote`
+- `GET /api/notes/getnotes`
+- `GET /api/notes/getnote/:id`
+- `PUT /api/notes/updatenote/:id`
+- `DELETE /api/notes/deletenote/:id`
+
+**Project Folder:** [Note App](./WEEK%202%20%E2%80%93%20Backend%20Development/Note%20App/)
+
+---
+
+### 2. User Authentication and To-Do API
+
+A backend API that combines user authentication with a complete To-Do task workflow.
+
+- User registration and login
+- Password hashing with bcrypt
+- JWT authentication middleware
+- User profile retrieval
+- Create and retrieve To-Do tasks
+- Update task details
+- Update task completion status
+- Delete tasks
+- MongoDB data persistence
+- Postman collection and environment files
+
+**Technologies:** Node.js, Express 5, MongoDB, Mongoose, JWT, bcrypt, CORS, dotenv
+
+**Main API Routes:**
+
+- `POST /api/users/register`
+- `POST /api/users/login`
+- `GET /api/users/profile`
+- `POST /api/todos/addtodo`
+- `GET /api/todos/gettodos`
+- `PUT /api/todos/updatetodo/:id`
+- `PATCH /api/todos/updatetodo/:id`
+- `DELETE /api/todos/deletetodo/:id`
+
+**Project Folder:** [User Authentication +TO-DO](./WEEK%202%20%E2%80%93%20Backend%20Development/User%20Authentication%20+TO-DO/)
+
+---
+
 ## Technologies
 
-### Completed in Week 1
+### Completed in Weeks 1 and 2
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### Planned MERN Stack Topics
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Full MERN Stack](https://img.shields.io/badge/Full%20MERN%20Stack-Complete%20Integration-orange?style=for-the-badge)
 
 ---
 
@@ -142,6 +209,28 @@ To create a production build:
 npm run build
 ```
 
+### Week 2 Backend Projects
+
+Node.js, npm, and a running MongoDB instance or MongoDB Atlas connection are required.
+
+```powershell
+cd "WEEK 2 – Backend Development/Note App"
+npm install
+Copy-Item .example.env .env
+npm run dev
+```
+
+To run the authentication and To-Do API:
+
+```powershell
+cd "WEEK 2 – Backend Development/User Authentication +TO-DO"
+npm install
+Copy-Item .example.env .env
+npm run dev
+```
+
+Set `MONGO_URI` and `JWT_SECRET` in each `.env` file before starting the servers. The `.example.env` files contain the required variable names.
+
 ---
 
 ## Learning Outcomes
@@ -156,6 +245,15 @@ npm run build
 - Implemented search and filtering
 - Set up applications with Vite
 - Organized frontend projects for maintainability
+- Built REST APIs with Node.js and Express
+- Modeled application data with MongoDB and Mongoose
+- Connected Express servers to MongoDB
+- Implemented JWT-based authentication
+- Secured password data with bcrypt
+- Created protected routes with authentication middleware
+- Implemented CRUD operations
+- Used environment variables for configuration
+- Tested API workflows with Postman
 
 ---
 
