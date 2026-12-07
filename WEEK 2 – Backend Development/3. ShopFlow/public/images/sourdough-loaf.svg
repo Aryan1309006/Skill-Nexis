@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Artisan Sourdough Loaf">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef9c3" />
+      <stop offset="100%" stop-color="#fde047" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="20" fill="url(#bg8)" />
+  <path d="M90 195 C90 110 140 82 200 82 C260 82 310 110 310 195 C310 218 292 228 270 228 H130 C108 228 90 218 90 195 Z" fill="#b45309" />
+  <path d="M112 186 C112 124 150 100 200 100 C250 100 288 124 288 186 Z" fill="#d97706" />
+  <path d="M148 126 Q180 146 212 122" stroke="#fef3c7" stroke-width="7" fill="none" stroke-linecap="round" />
+  <path d="M180 156 Q216 176 248 152" stroke="#fef3c7" stroke-width="7" fill="none" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Bamboo Bath and Shower Organizer">
+  <defs>
+    <linearGradient id="bg10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfccb" />
+      <stop offset="100%" stop-color="#d9f99d" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="20" fill="url(#bg10)" />
+  <rect x="95" y="120" width="210" height="110" rx="14" fill="#b45309" />
+  <rect x="108" y="132" width="184" height="86" rx="8" fill="#fef3c7" />
+  <line x1="108" y1="154" x2="292" y2="154" stroke="#d97706" stroke-width="5" />
+  <line x1="108" y1="176" x2="292" y2="176" stroke="#d97706" stroke-width="5" />
+  <line x1="108" y1="198" x2="292" y2="198" stroke="#d97706" stroke-width="5" />
+  <rect x="135" y="74" width="40" height="58" rx="8" fill="#0d9488" />
+  <rect x="195" y="92" width="66" height="40" rx="10" fill="#f472b6" />
+</svg>

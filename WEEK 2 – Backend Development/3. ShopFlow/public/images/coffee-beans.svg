@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Organic Ethiopian Coffee Beans">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="20" fill="url(#bg)" />
+  <rect x="135" y="55" width="130" height="190" rx="18" fill="#78350f" />
+  <path d="M135 80 H265" stroke="#92400e" stroke-width="6" />
+  <rect x="155" y="105" width="90" height="90" rx="12" fill="#fef3c7" />
+  <ellipse cx="200" cy="145" rx="22" ry="15" transform="rotate(-25 200 145)" fill="#451a03" />
+  <path d="M185 135 Q200 148 215 155" stroke="#fef3c7" stroke-width="3" fill="none" stroke-linecap="round" />
+  <circle cx="115" cy="225" r="14" fill="#451a03" />
+  <circle cx="285" cy="220" r="12" fill="#451a03" />
+  <circle cx="298" cy="238" r="10" fill="#78350f" />
+  <text x="200" y="182" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#78350f">ETHIOPIAN</text>
+</svg>

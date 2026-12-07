@@ -2,11 +2,11 @@
 
 ![Internship](https://img.shields.io/badge/Skill%20Nexis-4--Week%20Internship-blue)
 ![Track](https://img.shields.io/badge/Track-Full%20Stack%20Development%20(MERN)-green)
-![Status](https://img.shields.io/badge/Status-Week%202%20Completed-success)
+![Status](https://img.shields.io/badge/Status-Week%203%20Completed-success)
 
 A collection of projects completed during the **4-Week Full Stack Development (MERN) Internship** at [Skill Nexis](https://www.skillnexis.in/).
 
-This repository documents the learning journey through frontend fundamentals, React development, and upcoming full-stack MERN topics. Each project is organized by week and is designed to demonstrate the concepts learned during the internship.
+This repository documents the learning journey through frontend fundamentals, backend development, and full-stack MERN integration. Each project is organized by week and demonstrates concepts practiced during the internship.
 
 ---
 
@@ -19,9 +19,13 @@ Skill Nexis/
 │   ├── 02-React-Components-Practice/
 │   └── 03-React-Blog-UI/
 ├── WEEK 2 – Backend Development/
-│   ├── Note App/
-│   └── User Authentication +TO-DO/
-├── WEEK 3 – (To be added)
+│   ├── 1. User Authentication +TO-DO/
+│   ├── 2. Note App/
+│   └── 3. ShopFlow/
+├── WEEK 3 – Full Stack Integration/
+│   ├── 1. Full Stack To-Do Application/
+│   ├── 2.Image Upload/
+│   └── TaskManager/
 └── WEEK 4 – (To be added)
 ```
 
@@ -33,7 +37,8 @@ Skill Nexis/
 |---|---|---|
 | Week 1 | Frontend Fundamentals and React | Completed |
 | Week 2 | Backend Development with Node.js, Express, and MongoDB | Completed |
-
+| Week 3 | Full Stack Integration | Completed |
+| Week 4 | To be added | Not started |
 
 ---
 
@@ -116,7 +121,7 @@ A RESTful notes API built with Node.js, Express, MongoDB, and Mongoose. The API 
 - `PUT /api/notes/updatenote/:id`
 - `DELETE /api/notes/deletenote/:id`
 
-**Project Folder:** [Note App](./WEEK%202%20%E2%80%93%20Backend%20Development/Note%20App/)
+**Project Folder:** [Note App](./WEEK%202%20%E2%80%93%20Backend%20Development/2.%20Note%20App/)
 
 ---
 
@@ -133,7 +138,6 @@ A backend API that combines user authentication with a complete To-Do task workf
 - Update task completion status
 - Delete tasks
 - MongoDB data persistence
-- Postman collection and environment files
 
 **Technologies:** Node.js, Express 5, MongoDB, Mongoose, JWT, bcrypt, CORS, dotenv
 
@@ -148,13 +152,56 @@ A backend API that combines user authentication with a complete To-Do task workf
 - `PATCH /api/todos/updatetodo/:id`
 - `DELETE /api/todos/deletetodo/:id`
 
-**Project Folder:** [User Authentication +TO-DO](./WEEK%202%20%E2%80%93%20Backend%20Development/User%20Authentication%20+TO-DO/)
+**Project Folder:** [User Authentication +TO-DO](./WEEK%202%20%E2%80%93%20Backend%20Development/1.%20User%20Authentication%20+TO-DO/)
+
+---
+
+## Week 3 – Full Stack Integration
+
+### 1. Full Stack To-Do Application
+
+A React client and Express/MongoDB API for authenticated, user-specific to-do management.
+
+- Register and sign in with JWT authentication
+- Create, list, edit, complete, and delete personal to-dos
+- Protected routes, session persistence, and responsive Tailwind interface
+- API health endpoint
+
+**Technologies:** React 19, Vite 8, Tailwind CSS 4, Axios, Node.js, Express 5, MongoDB, Mongoose, JWT
+
+**Project Folder:** [Full Stack To-Do Application](./WEEK%203%20%E2%80%93%20Full%20Stack%20Integration/1.%20Full%20Stack%20To-Do%20Application/)
+
+### 2. Image Upload
+
+A React image-upload and gallery application backed by an Express API.
+
+- Preview and upload image files
+- Validate image type and enforce a 2 MB upload limit
+- View uploaded images in a gallery
+- Store uploads on the backend filesystem and serve them as static files
+
+**Technologies:** React 19, Vite 8, Tailwind CSS 4, Axios, Node.js, Express 5, Multer
+
+**Project Folder:** [Image Upload](./WEEK%203%20%E2%80%93%20Full%20Stack%20Integration/2.Image%20Upload/)
+
+### 3. Task Manager
+
+A MERN task-management application with authentication, task ownership, and a dashboard.
+
+- Register, sign in, and view a personal task dashboard
+- Create, read, update, and delete tasks
+- Filter tasks by status, priority, search term, and overdue state
+- Validate requests and protect task routes
+
+**Technologies:** React 18, Vite 5, Tailwind CSS 3, React Router, Node.js, Express 4, MongoDB, Mongoose, JWT
+
+**Project Folder:** [TaskManager](./WEEK%203%20%E2%80%93%20Full%20Stack%20Integration/TaskManager/)
 
 ---
 
 ## Technologies
 
-### Completed in Weeks 1 and 2
+### Completed in Weeks 1–3
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -165,11 +212,13 @@ A backend API that combines user authentication with a complete To-Do task workf
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Multer](https://img.shields.io/badge/Multer-333333?style=for-the-badge)
 
-### Planned MERN Stack Topics
+### Full-Stack Integration
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Full MERN Stack](https://img.shields.io/badge/Full%20MERN%20Stack-Complete%20Integration-orange?style=for-the-badge)
+![Full MERN Stack](https://img.shields.io/badge/Full%20MERN%20Stack-Integration%20Projects-orange?style=for-the-badge)
 
 ---
 
@@ -187,7 +236,7 @@ Open `index.html` directly in a browser.
 
 ### React Projects
 
-Node.js and npm are required.
+Node.js and npm are required for the Vite projects. ShopFlow and the Week 3 Vite 8 projects require Node.js 20.19+ or 22.12+; check each README for project-specific setup.
 
 ```bash
 cd "WEEK 1 – Frontend Fundamentals/02-React-Components-Practice"
@@ -214,7 +263,7 @@ npm run build
 Node.js, npm, and a running MongoDB instance or MongoDB Atlas connection are required.
 
 ```powershell
-cd "WEEK 2 – Backend Development/Note App"
+cd "WEEK 2 – Backend Development/2. Note App"
 npm install
 Copy-Item .example.env .env
 npm run dev
@@ -223,13 +272,36 @@ npm run dev
 To run the authentication and To-Do API:
 
 ```powershell
-cd "WEEK 2 – Backend Development/User Authentication +TO-DO"
+cd "WEEK 2 – Backend Development/1. User Authentication +TO-DO"
 npm install
 Copy-Item .example.env .env
 npm run dev
 ```
 
 Set `MONGO_URI` and `JWT_SECRET` in each `.env` file before starting the servers. The `.example.env` files contain the required variable names.
+
+### Week 3 Full-Stack Projects
+
+The To-Do Application and TaskManager require MongoDB. For each, install the server and client dependencies in separate terminals, configure the server `.env` from its example file, then start both applications with `npm run dev`.
+
+For the To-Do Application:
+
+```powershell
+cd "WEEK 3 – Full Stack Integration/1. Full Stack To-Do Application/server"
+npm install
+Copy-Item .example.env .env
+npm run dev
+```
+
+In another terminal:
+
+```powershell
+cd "WEEK 3 – Full Stack Integration/1. Full Stack To-Do Application/client"
+npm install
+npm run dev
+```
+
+TaskManager uses `server/.env.example` as its environment template. Image Upload does not require MongoDB; install dependencies in its `backend` and `frontend` folders and run `npm run dev` in each. See each project's README for environment details and exact setup steps.
 
 ---
 
@@ -253,7 +325,9 @@ Set `MONGO_URI` and `JWT_SECRET` in each `.env` file before starting the servers
 - Created protected routes with authentication middleware
 - Implemented CRUD operations
 - Used environment variables for configuration
-- Tested API workflows with Postman
+- Connected React clients to backend APIs
+- Built authenticated full-stack task management applications
+- Uploaded and served image files with Multer
 
 ---
 
