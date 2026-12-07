@@ -38,7 +38,7 @@ Skill Nexis/
 | Week 1 | Frontend Fundamentals and React | Completed |
 | Week 2 | Backend Development with Node.js, Express, and MongoDB | Completed |
 | Week 3 | Full Stack Integration | Completed |
-| Week 4 | To be added | Not started |
+
 
 ---
 
